@@ -1,0 +1,17 @@
+# Metadatos y almacenes locales de Spark / Hive
+metastore_db/
+spark-warehouse/
+derby.log
+
+# Checkpoints y datos temporales locales
+checkpoints/
+tmp/
+*.parquet
+*.csv
+
+# Logs y artefactos de Python / Docker
+*.log
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
